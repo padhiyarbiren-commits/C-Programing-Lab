@@ -1,0 +1,177 @@
+<mxfile host="Electron" agent="ChatGPT" pages="2">
+  <diagram name="Recharge Plan Flowchart" id="recharge-plan-flowchart">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1169" pageHeight="1654" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="start" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;strokeWidth=2;glass=1;shadow=1;fontFamily=Lucida Console;" value="Start" vertex="1">
+          <mxGeometry height="50" width="120" x="500" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="a" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;strokeWidth=2;roundedPerimeter=1;glass=1;shadow=1;fontFamily=Lucida Console;" value="Display Starter Plan" vertex="1">
+          <mxGeometry height="50" width="220" x="290" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="b" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;strokeWidth=2;roundedPerimeter=1;shadow=1;glass=1;multiple=0;fontFamily=Lucida Console;" value="Display Value Plan" vertex="1">
+          <mxGeometry height="50" width="220" x="590" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="c" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;strokeWidth=2;roundedPerimeter=1;glass=1;shadow=1;fontFamily=Lucida Console;" value="Display Power Plan" vertex="1">
+          <mxGeometry height="50" width="220" x="320" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="d" parent="1" style="whiteSpace=wrap;html=1;fillColor=#0050ef;strokeColor=#001DBC;fontColor=#ffffff;strokeWidth=2;shadow=1;roundedPerimeter=1;glass=1;rounded=1;fontFamily=Lucida Console;" value="Input Daily Data Need" vertex="1">
+          <mxGeometry height="55" width="220" x="600" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="e" parent="1" style="whiteSpace=wrap;html=1;fillColor=#0050ef;strokeColor=#001DBC;fontColor=#ffffff;strokeWidth=2;roundedPerimeter=1;shadow=1;glass=1;rounded=1;fontFamily=Lucida Console;" value="Input Days Needed" vertex="1">
+          <mxGeometry height="55" width="220" x="320" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="f" parent="1" style="whiteSpace=wrap;html=1;fillColor=#0050ef;strokeColor=#001DBC;fontColor=#ffffff;strokeWidth=2;shadow=1;roundedPerimeter=1;glass=1;rounded=1;fontFamily=Lucida Console;" value="Initialize Best Plan = NONE" vertex="1">
+          <mxGeometry height="55" width="220" x="620" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="g" parent="1" style="rhombus;whiteSpace=wrap;html=1;glass=1;strokeWidth=2;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;fontFamily=Lucida Console;" value="Starter Fits?" vertex="1">
+          <mxGeometry height="90" width="150" x="355" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="h" parent="1" style="rounded=1;whiteSpace=wrap;html=1;glass=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;strokeWidth=2;roundedPerimeter=1;shadow=1;fontFamily=Lucida Console;" value="Set Best Plan to Starter" vertex="1">
+          <mxGeometry height="50" width="220" x="265" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="i" parent="1" style="whiteSpace=wrap;html=1;fillColor=#0050ef;strokeColor=#001DBC;fontColor=#ffffff;glass=1;rounded=1;roundedPerimeter=1;strokeWidth=2;aspect=fixed;shadow=1;fontFamily=Lucida Console;" value="Value Fits?" vertex="1">
+          <mxGeometry height="50" width="220" x="635" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="j" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;strokeWidth=2;glass=1;roundedPerimeter=1;shadow=1;fontFamily=Lucida Console;" value="Update Best Plan to Value" vertex="1">
+          <mxGeometry height="50" width="220" x="415" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="k" parent="1" style="rhombus;whiteSpace=wrap;html=1;glass=1;strokeWidth=2;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;rounded=1;roundedPerimeter=1;shadow=1;fontFamily=Lucida Console;" value="Power Fits?" vertex="1">
+          <mxGeometry height="90" width="150" x="740" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="l" parent="1" style="rounded=1;whiteSpace=wrap;html=1;glass=1;roundedPerimeter=1;strokeWidth=2;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;shadow=1;fontFamily=Lucida Console;" value="Update Best Plan to Power" vertex="1">
+          <mxGeometry height="50" width="220" x="250" y="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="m" parent="1" style="rhombus;whiteSpace=wrap;html=1;shadow=1;glass=1;strokeWidth=2;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;rounded=1;roundedPerimeter=1;fontFamily=Lucida Console;" value="Best Plan Found?" vertex="1">
+          <mxGeometry height="90" width="150" x="570" y="1110" as="geometry" />
+        </mxCell>
+        <mxCell id="n" parent="1" style="whiteSpace=wrap;html=1;glass=1;shadow=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;strokeWidth=2;rounded=1;roundedPerimeter=1;fontFamily=Lucida Console;" value="Display Selected Plan and Price" vertex="1">
+          <mxGeometry height="60" width="250" x="790" y="1250" as="geometry" />
+        </mxCell>
+        <mxCell id="o" parent="1" style="whiteSpace=wrap;html=1;fillColor=#0050ef;strokeColor=#001DBC;fontColor=#ffffff;roundedPerimeter=1;strokeWidth=2;shadow=1;glass=1;rounded=1;fontFamily=Lucida Console;" value="Display No Plan Fits" vertex="1">
+          <mxGeometry height="60" width="250" x="80" y="1250" as="geometry" />
+        </mxCell>
+        <mxCell id="end" parent="1" style="rounded=1;whiteSpace=wrap;html=1;glass=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;strokeWidth=2;fontFamily=Lucida Console;" value="End" vertex="1">
+          <mxGeometry height="50" width="120" x="500" y="1400" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" edge="1" parent="1" source="start" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;fillColor=#0050ef;strokeColor=#001DBC;fontFamily=Lucida Console;" target="a" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="a" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;fillColor=#0050ef;strokeColor=#001DBC;fontFamily=Lucida Console;" target="b" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="b" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;fillColor=#0050ef;strokeColor=#001DBC;fontFamily=Lucida Console;" target="c" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="c" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;fillColor=#0050ef;strokeColor=#001DBC;fontFamily=Lucida Console;" target="d" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="d" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;fillColor=#0050ef;strokeColor=#001DBC;fontFamily=Lucida Console;" target="e" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="e" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;fillColor=#0050ef;strokeColor=#001DBC;fontFamily=Lucida Console;" target="f" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="f" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;fillColor=#0050ef;strokeColor=#001DBC;fontFamily=Lucida Console;" target="g" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="n" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;fillColor=#0050ef;strokeColor=#001DBC;fontFamily=Lucida Console;" target="end" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="o" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;fillColor=#0050ef;strokeColor=#001DBC;fontFamily=Lucida Console;" target="end" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eg_yes" edge="1" parent="1" source="g" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;fillColor=#0050ef;strokeColor=#001DBC;fontFamily=Lucida Console;" target="h" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eg_no" edge="1" parent="1" source="g" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;fillColor=#0050ef;strokeColor=#001DBC;fontFamily=Lucida Console;" target="i" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ei_yes" edge="1" parent="1" source="i" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;fillColor=#0050ef;strokeColor=#001DBC;fontFamily=Lucida Console;" target="j" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ei_no" edge="1" parent="1" source="i" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;fillColor=#0050ef;strokeColor=#001DBC;fontFamily=Lucida Console;" target="k" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ek_yes" edge="1" parent="1" source="k" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;fillColor=#0050ef;strokeColor=#001DBC;fontFamily=Lucida Console;" target="l" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ek_no" edge="1" parent="1" source="k" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;fillColor=#0050ef;strokeColor=#001DBC;fontFamily=Lucida Console;" target="m" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="em_yes" edge="1" parent="1" source="m" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;fillColor=#0050ef;strokeColor=#001DBC;fontFamily=Lucida Console;" target="n" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="em_no" edge="1" parent="1" source="m" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;fillColor=#0050ef;strokeColor=#001DBC;fontFamily=Lucida Console;" target="o" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h_to_i" edge="1" parent="1" source="h" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;fillColor=#0050ef;strokeColor=#001DBC;fontFamily=Lucida Console;" target="i" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="j_to_k" edge="1" parent="1" source="j" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;fillColor=#0050ef;strokeColor=#001DBC;fontFamily=Lucida Console;" target="k" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_to_m" edge="1" parent="1" source="l" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;fillColor=#0050ef;strokeColor=#001DBC;fontFamily=Lucida Console;" target="m" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Compile vs Interpret" id="compile-vs-interpret">
+    <mxGraphModel dx="2592" dy="809" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1654" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c1" parent="1" style="whiteSpace=wrap;html=1;shadow=1;glass=1;fillColor=#a0522d;fontColor=#ffffff;strokeColor=#6D1F00;" value="Source File" vertex="1">
+          <mxGeometry height="55" width="170" x="60" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;glass=1;shadow=1;fillColor=#a0522d;fontColor=#ffffff;strokeColor=#6D1F00;" value="Compiler" vertex="1">
+          <mxGeometry height="55" width="130" x="80" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#a0522d;fontColor=#ffffff;strokeColor=#6D1F00;glass=1;shadow=1;" value="Executable Program" vertex="1">
+          <mxGeometry height="55" width="170" x="60" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;glass=1;shadow=1;fillColor=#a0522d;fontColor=#ffffff;strokeColor=#6D1F00;" value="Run Executable" vertex="1">
+          <mxGeometry height="55" width="130" x="80" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" parent="1" style="ellipse;whiteSpace=wrap;html=1;glass=1;shadow=1;fillColor=#a0522d;fontColor=#ffffff;strokeColor=#6D1F00;" value="Program Runs" vertex="1">
+          <mxGeometry height="55" width="130" x="80" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="ct" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=24;fontFamily=Lucida Console;" value="COMPILER FLOW" vertex="1">
+          <mxGeometry height="35" width="190" x="55" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cl1" parent="1" style="text;html=1;align=center;fontFamily=Courier New;fontSize=20;" value="Program: Recharge Plan Selector" vertex="1">
+          <mxGeometry height="30" width="240" x="25" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="cl2" parent="1" style="text;html=1;align=center;fontFamily=Courier New;fontSize=20;" value="Programming language: C" vertex="1">
+          <mxGeometry height="30" width="240" x="25" y="645" as="geometry" />
+        </mxCell>
+        <mxCell id="i1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;glass=1;shadow=1;" value="Script File" vertex="1">
+          <mxGeometry height="55" width="170" x="650" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="i2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;glass=1;shadow=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="Interpreter" vertex="1">
+          <mxGeometry height="55" width="130" x="670" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="i3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;glass=1;shadow=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="Read Next Line" vertex="1">
+          <mxGeometry height="55" width="170" x="650" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="i4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;shadow=1;glass=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="Execute Current Line" vertex="1">
+          <mxGeometry height="55" width="170" x="650" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="i5" parent="1" style="ellipse;whiteSpace=wrap;html=1;glass=1;shadow=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="Program Runs" vertex="1">
+          <mxGeometry height="55" width="130" x="670" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="it" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=24;fontFamily=Lucida Console;" value="INTERPRETER FLOW" vertex="1">
+          <mxGeometry height="35" width="220" x="625" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="il1" parent="1" style="text;html=1;align=center;fontFamily=Courier New;fontSize=20;" value="Program: Recharge Plan Selector" vertex="1">
+          <mxGeometry height="30" width="260" x="605" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="il2" parent="1" style="text;html=1;align=center;fontFamily=Courier New;fontSize=20;" value="Programming language: Python" vertex="1">
+          <mxGeometry height="30" width="260" x="605" y="645" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
