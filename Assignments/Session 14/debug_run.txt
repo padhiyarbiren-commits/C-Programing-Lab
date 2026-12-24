@@ -1,0 +1,34 @@
+
+==== DEBUGGING ====
+
+BEFORE FIXING:
+
+1. Runtime Error:
+   Removed & from scanf().
+   Compiler warning appeared.
+   Program may crash or behave incorrectly.
+
+2. Logic Error:
+   Four-wheeler parking fee was calculated
+   by charging every hour.
+
+   Input:
+   Vehicle: F
+   Hours: 3
+
+   Incorrect Fee: Rs. 90
+
+
+==== AFTER FIXING ====
+
+1. Runtime Error Fixed:
+   Added & in scanf().
+
+2. Logic Error Fixed:
+   Changed formula to (h - 1) * 30.
+
+   Input:
+   Vehicle: F
+   Hours: 3
+
+   Correct Fee: Rs. 60

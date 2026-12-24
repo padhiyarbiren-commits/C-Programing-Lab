@@ -1,0 +1,10 @@
+
+
+1. Line 9:
+   Expected ';' before 'printf'.
+
+2. Line 21:
+   'f' undeclared (first use in this function).
+
+3. Line 34:
+   Expected declaration or statement at end of input.
